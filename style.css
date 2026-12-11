@@ -115,8 +115,7 @@ footer {
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
-/* Fotos em preto e branco. Para voltar às cores, apague esta regra. */
-main img { display: block; width: 100%; filter: grayscale(1) contrast(1.05); }
+main img { display: block; width: 100%; }
 
 .hero {
   flex-direction: row;
@@ -164,7 +163,7 @@ figcaption { color: var(--cinza); margin-top: .5rem; }
   text-align: center;
 }
 .ampliada::backdrop { background: rgb(0 0 0 / .92); }
-.ampliada img { display: block; max-width: 100%; max-height: 80vh; margin: 0 auto; filter: grayscale(1) contrast(1.05); }
+.ampliada img { display: block; max-width: 100%; max-height: 80vh; margin: 0 auto; }
 .ampliada p { padding: .75rem; color: var(--cinza); }
 .ampliada button {
   display: block;
