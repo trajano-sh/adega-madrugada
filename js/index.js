@@ -115,3 +115,22 @@ if (!reduzirMovimento && "IntersectionObserver" in window) {
     observador.observe(secao);
   });
 }
+
+// Menu hambúrguer: abre e fecha a lista de links no celular.
+const topo = document.querySelector(".topo");
+const botaoMenu = document.querySelector(".menu-botao");
+const menu = document.getElementById("menu");
+
+function alternarMenu(abrir) {
+  menu.classList.toggle("aberto", abrir);
+  botaoMenu.setAttribute("aria-expanded", String(abrir));
+  botaoMenu.setAttribute("aria-label", abrir ? "Fechar menu" : "Abrir menu");
+}
+
+topo.classList.add("com-menu");
+botaoMenu.addEventListener("click", () => alternarMenu(!menu.classList.contains("aberto")));
+// Fecha ao escolher uma seção ou apertar Esc.
+menu.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => alternarMenu(false)));
+document.addEventListener("keydown", (evento) => {
+  if (evento.key === "Escape") alternarMenu(false);
+});

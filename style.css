@@ -161,7 +161,6 @@ section[id] { scroll-margin-top: 4.5rem; }
 .topo nav { max-width: 100%; overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
 
 @media (max-width: 600px) {
-  .topo nav { gap: .9rem; font-size: .92rem; }
 }
 
 /* Topo: texto à esquerda, fachada à direita com degradê */
@@ -213,3 +212,31 @@ main .hero-foto {
 
 .horarios { list-style: none; max-width: 20rem; font-size: 1.05rem; }
 .horarios li { display: flex; justify-content: space-between; gap: 1rem; padding: .2rem 0; border-bottom: 1px solid var(--linha); }
+
+/* Menu hambúrguer no celular. A classe "com-menu" só existe se o JavaScript rodar. */
+.menu-botao { display: none; }
+
+@media (max-width: 700px) {
+  .topo.com-menu { flex-wrap: wrap; align-items: center; }
+  .com-menu .menu-botao {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    width: 44px;
+    height: 44px;
+    padding: 0 9px;
+    background: none;
+    border: 0;
+    cursor: pointer;
+  }
+  .menu-botao span { height: 2px; background: var(--branco); transition: transform .2s, opacity .2s; }
+  .menu-botao[aria-expanded="true"] span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+  .menu-botao[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .menu-botao[aria-expanded="true"] span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+  .menu-botao:focus-visible { outline: 2px solid var(--branco); }
+
+  .topo.com-menu nav { display: none; width: 100%; flex-direction: column; gap: 0; }
+  .topo.com-menu nav.aberto { display: flex; }
+  .com-menu nav a { padding: .9rem 0; border-top: 1px solid var(--linha); font-size: 1.1rem; color: var(--branco); }
+}
