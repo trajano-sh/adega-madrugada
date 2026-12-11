@@ -178,3 +178,8 @@ figcaption { color: var(--cinza); margin-top: .5rem; }
 .galeria.drinks { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
 
 @media (min-width: 1000px) { .produtos { grid-template-columns: repeat(4, 1fr); } }
+
+/* WhatsApp no verde oficial */
+.botao .fa-whatsapp { color: #25d366; }
+.botao:hover .fa-whatsapp { color: inherit; }
+.zap { background: #25d366; color: var(--branco); border: 0; box-shadow: none; }
