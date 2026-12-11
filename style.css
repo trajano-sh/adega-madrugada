@@ -210,3 +210,6 @@ main .hero-foto {
   .hero-texto { width: 100%; align-items: center; text-align: center; margin-top: -2rem; }
   .hero .acoes { justify-content: center; }
 }
+
+.horarios { list-style: none; max-width: 20rem; font-size: 1.05rem; }
+.horarios li { display: flex; justify-content: space-between; gap: 1rem; padding: .2rem 0; border-bottom: 1px solid var(--linha); }

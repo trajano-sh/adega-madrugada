@@ -1,22 +1,68 @@
 // Mostra se a adega está aberta agora, usando o horário de São Paulo.
-const ABRE = 12;
-const FECHA = 2; // fecha na madrugada do dia seguinte
+// Um item por dia, começando no domingo: [abre, fecha]. null = não abre.
+// Fechar depois da meia-noite passa de 24: 26 significa 2h do dia seguinte.
+const HORARIOS = [
+  [12, 22], // domingo
+  null,     // segunda
+  [12, 21], // terça
+  [12, 24], // quarta
+  [12, 24], // quinta
+  [12, 26], // sexta
+  [12, 26], // sábado
+];
+const DIAS = ["domingo", "segunda", "terça", "quarta", "quinta", "sexta", "sábado"];
+
+function agoraEmSaoPaulo() {
+  const partes = new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/Sao_Paulo",
+    weekday: "short",
+    hour: "2-digit",
+    hourCycle: "h23",
+  }).formatToParts(new Date());
+  const valor = (tipo) => partes.find((parte) => parte.type === tipo).value;
+
+  return {
+    dia: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(valor("weekday")),
+    hora: Number(valor("hour")),
+  };
+}
+
+function formatarHora(hora) {
+  return hora === 24 ? "00h" : `${hora % 24}h`;
+}
+
+// Devolve a hora de fechar se estiver aberta, ou null se estiver fechada.
+function fechamentoAtual({ dia, hora }) {
+  const hoje = HORARIOS[dia];
+  if (hoje && hora >= hoje[0] && hora < hoje[1]) return hoje[1];
+
+  // De madrugada, ainda pode valer o turno que começou ontem.
+  const ontem = HORARIOS[(dia + 6) % 7];
+  if (ontem && hora + 24 < ontem[1]) return ontem[1];
+
+  return null;
+}
+
+function proximaAbertura({ dia, hora }) {
+  const hoje = HORARIOS[dia];
+  if (hoje && hora < hoje[0]) return `hoje às ${hoje[0]}h`;
+
+  let avanco = 1;
+  while (!HORARIOS[(dia + avanco) % 7]) avanco++;
+  const proximo = (dia + avanco) % 7;
+  const quando = avanco === 1 ? "amanhã" : DIAS[proximo];
+  return `${quando} às ${HORARIOS[proximo][0]}h`;
+}
 
 function atualizarStatus() {
-  const hora = Number(
-    new Intl.DateTimeFormat("pt-BR", {
-      timeZone: "America/Sao_Paulo",
-      hour: "2-digit",
-      hourCycle: "h23",
-    }).formatToParts(new Date()).find((parte) => parte.type === "hour").value
-  );
-
-  // O horário atravessa a meia-noite, por isso é "ou" e não "e".
-  const aberta = hora >= ABRE || hora < FECHA;
+  const agora = agoraEmSaoPaulo();
+  const fecha = fechamentoAtual(agora);
   const status = document.getElementById("status");
 
-  status.textContent = aberta ? "Aberta agora, até as 2h" : "Fechada agora, abre às 12h";
-  status.classList.toggle("aberta", aberta);
+  status.textContent = fecha
+    ? `Aberta agora, até as ${formatarHora(fecha)}`
+    : `Fechada agora, abre ${proximaAbertura(agora)}`;
+  status.classList.toggle("aberta", fecha !== null);
 }
 
 atualizarStatus();
