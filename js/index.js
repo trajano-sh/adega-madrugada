@@ -34,7 +34,7 @@ function ampliar(foto) {
   ampliada.showModal();
 }
 
-document.querySelectorAll(".hero-foto, .kit img, .galeria img").forEach((foto) => {
+document.querySelectorAll(".kit img, .galeria img").forEach((foto) => {
   foto.dataset.ampliar = "";
   foto.tabIndex = 0;
   foto.setAttribute("role", "button");
@@ -49,3 +49,23 @@ document.querySelectorAll(".hero-foto, .kit img, .galeria img").forEach((foto) =
 
 // Toque em qualquer lugar da tela ampliada para fechar.
 ampliada.addEventListener("click", () => ampliada.close());
+
+// Animação suave: cada seção aparece quando entra na tela.
+// Sem JavaScript, ou com "reduzir movimento" ligado, tudo já fica visível.
+const reduzirMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+if (!reduzirMovimento && "IntersectionObserver" in window) {
+  const observador = new IntersectionObserver((entradas) => {
+    entradas.forEach((entrada) => {
+      if (entrada.isIntersecting) {
+        entrada.target.classList.add("visivel");
+        observador.unobserve(entrada.target);
+      }
+    });
+  }, { rootMargin: "0px 0px -80px 0px" });
+
+  document.querySelectorAll(".faixa, .bloco").forEach((secao) => {
+    secao.classList.add("surgir");
+    observador.observe(secao);
+  });
+}
