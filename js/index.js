@@ -3,7 +3,7 @@
 // Fechar depois da meia-noite passa de 24: 26 significa 2h do dia seguinte.
 const HORARIOS = [
   [12, 22], // domingo
-  null,     // segunda
+  [12, 21], // segunda (fim de ano)
   [12, 21], // terça
   [12, 24], // quarta
   [12, 24], // quinta
