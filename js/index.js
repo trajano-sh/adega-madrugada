@@ -64,7 +64,7 @@ if (!reduzirMovimento && "IntersectionObserver" in window) {
     });
   }, { rootMargin: "0px 0px -80px 0px" });
 
-  document.querySelectorAll(".faixa, .bloco").forEach((secao) => {
+  document.querySelectorAll(".bloco").forEach((secao) => {
     secao.classList.add("surgir");
     observador.observe(secao);
   });
