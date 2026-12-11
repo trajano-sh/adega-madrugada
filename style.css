@@ -137,10 +137,7 @@ main .hero-foto { flex: 1 1 340px; max-width: 520px; min-width: 0; border: 1px s
 .kit { display: flex; flex-direction: column; border: 1px solid var(--linha); padding: 1rem; }
 .kit img { aspect-ratio: 1; object-fit: cover; }
 .kit h3 { font-size: 1.6rem; margin: 1rem 0 .4rem; }
-.kit p { color: var(--cinza); margin-bottom: 1rem; }
-.kit .botao { margin-top: auto; text-align: center; }
-.kit.livre { justify-content: center; text-align: center; padding: 2rem; }
-.kit.livre .botao { margin-top: 1rem; }
+.kit p { color: var(--cinza); }
 
 .galeria img { aspect-ratio: 4 / 5; object-fit: cover; }
 figcaption { color: var(--cinza); margin-top: .5rem; }
@@ -152,4 +149,33 @@ figcaption { color: var(--cinza); margin-top: .5rem; }
   margin-top: 3rem;
   border: 1px solid var(--linha);
   filter: grayscale(1) invert(.92);
+}
+
+.aviso { color: var(--cinza); margin: -1.5rem 0 2rem; }
+
+/* Fotos que ampliam */
+[data-ampliar] { cursor: zoom-in; }
+[data-ampliar]:focus-visible { outline: 2px solid var(--branco); outline-offset: 3px; }
+.ampliada {
+  margin: auto;
+  max-width: min(92vw, 900px);
+  padding: 0;
+  border: 0;
+  background: var(--preto);
+  color: var(--branco);
+  text-align: center;
+}
+.ampliada::backdrop { background: rgb(0 0 0 / .92); }
+.ampliada img { display: block; max-width: 100%; max-height: 80vh; margin: 0 auto; filter: grayscale(1) contrast(1.05); }
+.ampliada p { padding: .75rem; color: var(--cinza); }
+.ampliada button {
+  display: block;
+  margin-left: auto;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--branco);
+  background: var(--preto);
+  color: var(--branco);
+  font-size: 1.6rem;
+  cursor: pointer;
 }

@@ -14,7 +14,7 @@
   <header class="topo">
     <a class="marca" href="#inicio">Adega da Madrugada</a>
     <nav>
-      <a href="#kits">Kits</a>
+      <a href="#kits">Cestas</a>
       <a href="#produtos">Produtos</a>
       <a href="#galeria">Fotos</a>
       <a href="#local">Onde estamos</a>
@@ -44,42 +44,33 @@
     </aside>
 
     <section class="bloco" id="kits">
-      <h2>Kits e cestas para presente</h2>
+      <h2>Cestas que já fizemos</h2>
+      <p class="aviso">Hoje não montamos mais, mas elas fazem parte da história da adega.</p>
       <div class="kits">
         <article class="kit">
           <img src="img/kit-tanqueray.jpg" alt="Kit Gin Tônica" loading="lazy">
           <h3>Kit Gin Tônica</h3>
           <p>Duas garrafas Tanqueray, chocolates e Halls.</p>
-          <a class="botao" href="https://wa.me/5511958569462?text=Ol%C3%A1%21%20Quero%20saber%20sobre%20o%20Kit%20Gin%20T%C3%B4nica." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Consultar</a>
         </article>
         <article class="kit">
           <img src="img/kit-buchanans.jpg" alt="Kit Buchanan's" loading="lazy">
           <h3>Kit Buchanan's</h3>
           <p>Whisky 12 anos, energético, petiscos e doces.</p>
-          <a class="botao" href="https://wa.me/5511958569462?text=Ol%C3%A1%21%20Quero%20saber%20sobre%20o%20Kit%20Buchanan%27s." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Consultar</a>
         </article>
         <article class="kit">
           <img src="img/kit-bombay.jpg" alt="Kit Bombay" loading="lazy">
           <h3>Kit Bombay</h3>
           <p>Gin Bombay Sapphire, taça, miniatura, energéticos e chocolates.</p>
-          <a class="botao" href="https://wa.me/5511958569462?text=Ol%C3%A1%21%20Quero%20saber%20sobre%20o%20Kit%20Bombay." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Consultar</a>
         </article>
         <article class="kit">
           <img src="img/cesta-jack.jpg" alt="Cesta Jack Daniel's" loading="lazy">
           <h3>Cesta Jack Daniel's</h3>
           <p>Whisky, energéticos, amendoins, chocolate e brindes.</p>
-          <a class="botao" href="https://wa.me/5511958569462?text=Ol%C3%A1%21%20Quero%20saber%20sobre%20a%20Cesta%20Jack%20Daniel%27s." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Consultar</a>
         </article>
         <article class="kit">
           <img src="img/kit-heineken.jpg" alt="Kit Heineken" loading="lazy">
           <h3>Kit Heineken</h3>
           <p>Duas cervejas, amendoim, doces e abridor.</p>
-          <a class="botao" href="https://wa.me/5511958569462?text=Ol%C3%A1%21%20Quero%20saber%20sobre%20o%20Kit%20Heineken." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Consultar</a>
-        </article>
-        <article class="kit livre">
-          <h3>Monte o seu</h3>
-          <p>Escolha a bebida e os acompanhamentos, e consulte a gente.</p>
-          <a class="botao cheio" href="https://wa.me/5511958569462?text=Ol%C3%A1%21%20Quero%20montar%20um%20kit." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Montar kit</a>
         </article>
       </div>
     </section>
@@ -163,6 +154,12 @@
   <a class="zap" href="https://wa.me/5511958569462" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">
     <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
   </a>
+
+  <dialog class="ampliada" id="ampliada" aria-label="Foto ampliada">
+    <button type="button" aria-label="Fechar">&times;</button>
+    <img id="ampliada-foto" src="" alt="">
+    <p id="ampliada-legenda"></p>
+  </dialog>
 
   <script src="js/index.js"></script>
 </body>

@@ -21,3 +21,31 @@ function atualizarStatus() {
 
 atualizarStatus();
 setInterval(atualizarStatus, 60000);
+
+// Fotos que ampliam: o <dialog> já fecha sozinho com a tecla Esc.
+const ampliada = document.getElementById("ampliada");
+const fotoAmpliada = document.getElementById("ampliada-foto");
+const legenda = document.getElementById("ampliada-legenda");
+
+function ampliar(foto) {
+  fotoAmpliada.src = foto.src;
+  fotoAmpliada.alt = foto.alt;
+  legenda.textContent = foto.alt;
+  ampliada.showModal();
+}
+
+document.querySelectorAll(".hero-foto, .kit img, .galeria img").forEach((foto) => {
+  foto.dataset.ampliar = "";
+  foto.tabIndex = 0;
+  foto.setAttribute("role", "button");
+  foto.addEventListener("click", () => ampliar(foto));
+  foto.addEventListener("keydown", (evento) => {
+    if (evento.key === "Enter" || evento.key === " ") {
+      evento.preventDefault();
+      ampliar(foto);
+    }
+  });
+});
+
+// Toque em qualquer lugar da tela ampliada para fechar.
+ampliada.addEventListener("click", () => ampliada.close());
