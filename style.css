@@ -151,8 +151,6 @@ figcaption { color: var(--cinza); margin-top: .5rem; }
   filter: grayscale(1) invert(.92);
 }
 
-.aviso { color: var(--cinza); margin: -1.5rem 0 2rem; }
-
 /* Fotos que ampliam */
 [data-ampliar] { cursor: zoom-in; }
 [data-ampliar]:focus-visible { outline: 2px solid var(--branco); outline-offset: 3px; }
@@ -179,3 +177,5 @@ figcaption { color: var(--cinza); margin-top: .5rem; }
   font-size: 1.6rem;
   cursor: pointer;
 }
+
+.galeria.drinks { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
