@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Adega da Madrugada | Desde 2017</title>
+  <meta name="theme-color" content="#000000">
   <meta name="description" content="Adega da Madrugada, desde 2017. Av. Alziro Zarur, 1239, Parque Savoy City. Cerveja, whisky, gin, gelo, carvão e mais. Sexta e sábado até as 2h.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
@@ -22,6 +23,7 @@
       <a href="#galeria">Fotos</a>
       <a href="#kits">Cestas</a>
       <a href="#local">Onde estamos</a>
+      <a class="pill" href="https://wa.me/5511958569462" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a>
     </nav>
   </header>
 
@@ -40,7 +42,7 @@
     </section>
 
     <section class="bloco" id="produtos">
-      <h2>O que tem na adega</h2>
+      <div class="cabecalho"><span class="num">01</span><h2>O que tem na adega</h2></div>
       <ul class="produtos">
         <li><h3>Cervejas</h3></li>
         <li><h3>Whisky</h3></li>
@@ -54,7 +56,7 @@
     </section>
 
     <section class="bloco" id="drinks">
-      <h2>Drinks da casa</h2>
+      <div class="cabecalho"><span class="num">02</span><h2>Drinks da casa</h2></div>
       <div class="galeria drinks">
         <figure>
           <img src="img/drink-limao.jpg" alt="Drink de limão" loading="lazy">
@@ -76,8 +78,8 @@
     </section>
 
     <section class="bloco" id="galeria">
-      <h2>Direto do balcão</h2>
-      <div class="galeria">
+      <div class="cabecalho"><span class="num">03</span><h2>Direto do balcão</h2></div>
+      <div class="galeria bento">
         <figure>
           <img src="img/jack-sabores.jpg" alt="Jack Daniel's Apple, Fire e Honey" loading="lazy">
           <figcaption>Jack Daniel's Apple, Fire e Honey</figcaption>
@@ -98,6 +100,9 @@
           <img src="img/tanqueray.jpg" alt="Tanqueray Gin &amp; Tonic" loading="lazy">
           <figcaption>Tanqueray Gin &amp; Tonic</figcaption>
         </figure>
+      </div>
+      <div class="carrossel-envoltorio">
+        <div class="galeria carrossel" role="region" aria-label="Mais fotos do balcão" tabindex="0">
         <figure>
           <img src="img/old-parr-silver.jpg" alt="Old Parr Silver com Red Bull e água de coco" loading="lazy">
           <figcaption>Old Parr Silver com Red Bull e água de coco</figcaption>
@@ -126,11 +131,16 @@
           <img src="img/imperio.jpg" alt="Cerveja Império" loading="lazy">
           <figcaption>Cerveja Império</figcaption>
         </figure>
+        </div>
+        <div class="carrossel-botoes">
+          <button type="button" data-passo="-1" aria-label="Fotos anteriores">&larr;</button>
+          <button type="button" data-passo="1" aria-label="Próximas fotos">&rarr;</button>
+        </div>
       </div>
     </section>
 
     <section class="bloco" id="kits">
-      <h2>Cestas que já fizemos</h2>
+      <div class="cabecalho"><span class="num">04</span><h2>Cestas que já fizemos</h2></div>
       <div class="kits">
         <article class="kit">
           <img src="img/kit-tanqueray.jpg" alt="Kit Gin Tônica" loading="lazy">
@@ -161,7 +171,7 @@
     </section>
 
     <section class="bloco" id="local">
-      <h2>Onde estamos</h2>
+      <div class="cabecalho"><span class="num">05</span><h2>Onde estamos</h2></div>
       <dl class="info">
         <div>
           <dt>Endereço</dt>
@@ -195,9 +205,19 @@
     </section>
   </main>
 
-  <footer>
-    <p>Venda de bebidas alcoólicas proibida para menores de 18 anos. Beba com moderação.</p>
-    <p>Adega da Madrugada · Desde 2017 · CNPJ 27.291.641/0001-07</p>
+  <footer class="rodape">
+    <p class="rodape-nome" aria-hidden="true">Adega da Madrugada</p>
+    <div class="rodape-linha">
+      <nav class="rodape-links" aria-label="Contato">
+        <a href="https://wa.me/5511958569462" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> (11) 95856-9462</a>
+        <a href="https://www.instagram.com/adegadamadrugada_/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram" aria-hidden="true"></i> @adegadamadrugada_</a>
+        <a href="#local"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Avenida Alziro Zarur, 1239</a>
+      </nav>
+      <div class="legal">
+        <p>Venda de bebidas alcoólicas proibida para menores de 18 anos. Beba com moderação.</p>
+        <p>Adega da Madrugada · Desde 2017 · CNPJ 27.291.641/0001-07</p>
+      </div>
+    </div>
   </footer>
 
   <a class="zap" href="https://wa.me/5511958569462" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">

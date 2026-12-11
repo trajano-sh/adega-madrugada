@@ -134,3 +134,45 @@ menu.querySelectorAll("a").forEach((link) => link.addEventListener("click", () =
 document.addEventListener("keydown", (evento) => {
   if (evento.key === "Escape") alternarMenu(false);
 });
+
+// Marca que o JavaScript está ativo (mostra os botões do carrossel).
+document.documentElement.classList.add("js");
+
+// Carrossel de fotos: os botões rolam 80% da largura visível.
+const carrossel = document.querySelector(".carrossel");
+document.querySelectorAll(".carrossel-botoes button").forEach((botao) => {
+  botao.addEventListener("click", () => {
+    carrossel.scrollBy({ left: Number(botao.dataset.passo) * carrossel.clientWidth * 0.8, behavior: "smooth" });
+  });
+});
+
+// Brilho que segue o mouse nos cards.
+document.querySelectorAll(".produtos li, .kit, .info > div").forEach((card) => {
+  card.classList.add("glow");
+  card.addEventListener("pointermove", (evento) => {
+    const caixa = card.getBoundingClientRect();
+    card.style.setProperty("--x", `${evento.clientX - caixa.left}px`);
+    card.style.setProperty("--y", `${evento.clientY - caixa.top}px`);
+  });
+});
+
+// Atraso em escada: os itens de cada seção aparecem um depois do outro.
+document.querySelectorAll(".bloco").forEach((secao) => {
+  secao.querySelectorAll(".produtos li, .galeria figure, .kit").forEach((item, indice) => {
+    item.style.setProperty("--i", indice % 6);
+  });
+});
+
+// A fachada se move devagar enquanto a página rola.
+const fotoHero = document.querySelector(".hero-foto");
+if (!reduzirMovimento && fotoHero) {
+  let aguardando = false;
+  window.addEventListener("scroll", () => {
+    if (aguardando) return;
+    aguardando = true;
+    requestAnimationFrame(() => {
+      fotoHero.style.setProperty("--par", `${Math.min(window.scrollY, 700) * 0.08}px`);
+      aguardando = false;
+    });
+  }, { passive: true });
+}
