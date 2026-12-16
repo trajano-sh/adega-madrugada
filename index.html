@@ -1,235 +1,271 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Adega da Madrugada | Desde 2017</title>
-  <meta name="theme-color" content="#000000">
-  <meta name="description" content="Adega da Madrugada, desde 2017. Av. Alziro Zarur, 1239, Parque Savoy City. Cerveja, whisky, gin, gelo, carvão e mais. Sexta e sábado até as 2h.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <title>Adega da Madrugada | Parque Savoy City, São Paulo</title>
+  <meta name="description" content="Desde 2017 no Parque Savoy City. Veja cervejas, destilados e drinks, consulte horários e fale com a Adega da Madrugada na Avenida Alziro Zarur, 1239.">
+  <meta property="og:title" content="Adega da Madrugada • Desde 2017">
+  <meta property="og:description" content="Conheça a vitrine e veja como chegar à adega no Parque Savoy City, São Paulo.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="https://raw.githubusercontent.com/trajano-sh/adega-madrugada/main/img/fachada.jpg">
+  <meta property="og:image:alt" content="Fachada da Adega da Madrugada">
+  <link rel="icon" href="img/lua.svg">
+  <link rel="preload" href="fonts/noto.ttf" as="font" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/index.js"></script>
 </head>
 <body>
-  <header class="topo">
-    <a class="marca" href="#inicio">Adega da Madrugada</a>
-    <button class="menu-botao" type="button" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
-      <span></span><span></span><span></span>
-    </button>
-    <nav id="menu">
-      <a href="#produtos">Produtos</a>
-      <a href="#drinks">Drinks</a>
-      <a href="#galeria">Fotos</a>
-      <a href="#kits">Cestas</a>
-      <a href="#local">Onde estamos</a>
-      <a class="pill" href="https://wa.me/5511958569462" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a>
-    </nav>
+  <svg class="simbolos" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="whatsapp" viewBox="0 0 24 24">
+      <path d="M3 21l1.3-4.6A9.5 9.5 0 1 1 8 19.8Z"/>
+      <path fill="currentColor" stroke="none" d="M8.5 6.8c-.6 0-1.7 1-1.7 2.5 0 3.3 5.1 8.4 8.5 7.8 1.5-.3 2.1-1.6 2-2.4l-2.9-1.5-1.3 1.4q-2.6-1.2-3.6-3.6l1-1.3-1.1-2.9Z"/>
+    </symbol>
+    <symbol id="pin" viewBox="0 0 24 24">
+      <path d="M12 22S4 14 4 10a8 8 0 1 1 16 0c0 4-8 12-8 12Z"/><circle cx="12" cy="10" r="2.7"/>
+    </symbol>
+  </svg>
+  <header>
+    <div class="topo largura">
+      <a class="marca" href="#inicio"><img src="img/lua.svg" width="32" height="32" alt="">Adega da Madrugada</a>
+      <button class="menu-botao" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="menu" aria-label="Principal">
+        <a href="#produtos">Vitrine</a>
+        <a href="#horarios">Horários</a>
+        <a href="#local">Localização</a>
+        <a href="#contato">A adega e contato</a>
+      </nav>
+      <a href="#horarios" class="status">Ver horários</a>
+    </div>
   </header>
-
-  <main>
-    <section class="hero" id="inicio">
-      <img class="hero-foto" src="img/fachada.jpg" alt="Fachada da Adega da Madrugada à noite, no número 1239">
-      <div class="hero-texto">
-      <h1>Adega <br>da&nbsp;Madrugada</h1>
-      <p class="desde">Desde 2017</p>
-      <p class="status" id="status">Veja nosso horário</p>
-      <div class="acoes">
-        <a class="botao cheio" href="#local">Ver endereço</a>
-        <a class="botao" href="https://wa.me/5511958569462" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Chamar no WhatsApp</a>
-      </div>
-      </div>
-    </section>
-
-    <section class="bloco" id="produtos">
-      <div class="cabecalho"><span class="num">01</span><h2>O que tem na adega</h2></div>
-      <ul class="produtos">
-        <li><h3>Cervejas</h3></li>
-        <li><h3>Whisky</h3></li>
-        <li><h3>Gin</h3></li>
-        <li><h3>Refrigerantes</h3></li>
-        <li><h3>Gelo</h3></li>
-        <li><h3>Carvão</h3></li>
-        <li><h3>Seda</h3></li>
-        <li><h3>E mais</h3></li>
-      </ul>
-    </section>
-
-    <section class="bloco" id="drinks">
-      <div class="cabecalho"><span class="num">02</span><h2>Drinks da casa</h2></div>
-      <div class="galeria drinks">
-        <figure>
-          <img src="img/drink-limao.jpg" alt="Drink de limão" loading="lazy">
-          <figcaption>Drink de limão</figcaption>
-        </figure>
-        <figure>
-          <img src="img/drink-morango.jpg" alt="Drink de morango com picolé" loading="lazy">
-          <figcaption>Drink de morango com picolé</figcaption>
-        </figure>
-        <figure>
-          <img src="img/drink-draft.jpg" alt="Drinks em duas camadas com Draft" loading="lazy">
-          <figcaption>Drinks em duas camadas com Draft</figcaption>
-        </figure>
-        <figure>
-          <img src="img/drink-gordons.jpg" alt="Drink no copo da adega com Gordon's" loading="lazy">
-          <figcaption>Drink no copo da adega com Gordon's</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="bloco" id="galeria">
-      <div class="cabecalho"><span class="num">03</span><h2>Direto do balcão</h2></div>
-      <div class="galeria bento">
-        <figure>
-          <img src="img/jack-sabores.jpg" alt="Jack Daniel's Apple, Fire e Honey" loading="lazy">
-          <figcaption>Jack Daniel's Apple, Fire e Honey</figcaption>
-        </figure>
-        <figure>
-          <img src="img/gin-sabores.jpg" alt="Gin Tropical &amp; Magic em quatro sabores" loading="lazy">
-          <figcaption>Gin Tropical &amp; Magic em quatro sabores</figcaption>
-        </figure>
-        <figure>
-          <img src="img/smirnoff.jpg" alt="Smirnoff Infusions, Red Bull e suco de maracujá" loading="lazy">
-          <figcaption>Smirnoff Infusions, Red Bull e suco de maracujá</figcaption>
-        </figure>
-        <figure>
-          <img src="img/licor-43.jpg" alt="Licor 43 Original e Horchata" loading="lazy">
-          <figcaption>Licor 43 Original e Horchata</figcaption>
-        </figure>
-        <figure>
-          <img src="img/tanqueray.jpg" alt="Tanqueray Gin &amp; Tonic" loading="lazy">
-          <figcaption>Tanqueray Gin &amp; Tonic</figcaption>
-        </figure>
-      </div>
-      <div class="carrossel-envoltorio">
-        <div class="galeria carrossel" role="region" aria-label="Mais fotos do balcão" tabindex="0">
-        <figure>
-          <img src="img/old-parr-silver.jpg" alt="Old Parr Silver com Red Bull e água de coco" loading="lazy">
-          <figcaption>Old Parr Silver com Red Bull e água de coco</figcaption>
-        </figure>
-        <figure>
-          <img src="img/old-parr-12.jpg" alt="Old Parr 12 anos com Red Bull e água de coco" loading="lazy">
-          <figcaption>Old Parr 12 anos com Red Bull e água de coco</figcaption>
-        </figure>
-        <figure>
-          <img src="img/buchanans-balcao.jpg" alt="Buchanan's DeLuxe com Red Bull e água de coco" loading="lazy">
-          <figcaption>Buchanan's DeLuxe com Red Bull e água de coco</figcaption>
-        </figure>
-        <figure>
-          <img src="img/jack-balcao.jpg" alt="Jack Daniel's com Red Bull e água de coco" loading="lazy">
-          <figcaption>Jack Daniel's com Red Bull e água de coco</figcaption>
-        </figure>
-        <figure>
-          <img src="img/white-horse.jpg" alt="White Horse com Red Bull e água de coco" loading="lazy">
-          <figcaption>White Horse com Red Bull e água de coco</figcaption>
-        </figure>
-        <figure>
-          <img src="img/double-black.jpg" alt="Johnnie Walker Double Black com Red Bull e água de coco" loading="lazy">
-          <figcaption>Johnnie Walker Double Black com Red Bull e água de coco</figcaption>
-        </figure>
-        <figure>
-          <img src="img/imperio.jpg" alt="Cerveja Império" loading="lazy">
-          <figcaption>Cerveja Império</figcaption>
-        </figure>
-        </div>
-        <div class="carrossel-botoes">
-          <button type="button" data-passo="-1" aria-label="Fotos anteriores">&larr;</button>
-          <button type="button" data-passo="1" aria-label="Próximas fotos">&rarr;</button>
+  <main id="inicio">
+    <section class="hero">
+      <img class="fachada" src="img/fachada.webp" fetchpriority="high" width="840" height="840" alt="Fachada iluminada da adega no número 1239">
+      <div class="largura">
+        <p class="desde">Desde 2017</p>
+        <h1>Adega da<br>Madrugada</h1>
+        <p class="frase">Sua adega no Parque Savoy City, São Paulo.</p>
+        <div class="acoes">
+          <a class="botao cheio" data-link="zap"><svg aria-hidden="true"><use href="#whatsapp"/></svg>Chamar no WhatsApp</a>
+          <a class="botao" data-link="rota"><svg aria-hidden="true"><use href="#pin"/></svg>Como chegar</a>
         </div>
       </div>
     </section>
-
-    <section class="bloco" id="kits">
-      <div class="cabecalho"><span class="num">04</span><h2>Cestas que já fizemos</h2></div>
-      <div class="kits">
-        <article class="kit">
-          <img src="img/kit-tanqueray.jpg" alt="Kit Gin Tônica" loading="lazy">
+    <section class="largura bloco" id="produtos">
+      <h2>Vitrine</h2>
+      <div class="filtros" role="group" aria-label="Filtrar por categoria">
+        <button>Todos</button>
+        <button>Cervejas</button>
+        <button>Destilados</button>
+        <button>Vinhos</button>
+        <button>Kits</button>
+        <button>Outros</button>
+      </div>
+      <div class="grade">
+        <article data-tipo="Cervejas">
+          <button aria-label="Ampliar foto de Cerveja Império">
+            <img src="img/imperio.webp" alt="Cerveja Império" width="750" height="750" loading="lazy">
+          </button>
+          <h3>Cerveja Império</h3>
+          <a>Perguntar no WhatsApp</a>
+        </article>
+        <article data-tipo="Destilados">
+          <button aria-label="Ampliar foto de Jack Daniel's Apple">
+            <img src="img/jack-sabores.webp" alt="Jack Daniel's Apple, Fire e Honey" width="900" height="900" loading="lazy">
+          </button>
+          <h3>Jack Daniel's Apple, Fire e Honey</h3>
+          <a>Perguntar no WhatsApp</a>
+        </article>
+        <article data-tipo="Outros">
+          <button aria-label="Ampliar foto de Drink de morango">
+            <img src="img/drink-morango.webp" alt="Drink de morango com picolé" width="880" height="1100" loading="lazy">
+          </button>
+          <h3>Drink de morango</h3>
+          <a>Perguntar no WhatsApp</a>
+        </article>
+        <article data-tipo="Destilados">
+          <button aria-label="Ampliar foto de Tanqueray Gin &amp; Tonic">
+            <img src="img/tanqueray.webp" alt="Tanqueray Gin &amp; Tonic" width="880" height="1100" loading="lazy">
+          </button>
+          <h3>Tanqueray Gin &amp; Tonic</h3>
+          <a>Perguntar no WhatsApp</a>
+        </article>
+        <article data-tipo="Destilados">
+          <button aria-label="Ampliar foto de Old Parr 12 anos">
+            <img src="img/old-parr-12.webp" alt="Old Parr 12 anos com Red Bull e água de coco" width="794" height="794" loading="lazy">
+          </button>
+          <h3>Old Parr 12 anos</h3>
+          <a>Perguntar no WhatsApp</a>
+        </article>
+        <article data-tipo="Destilados">
+          <button aria-label="Ampliar foto de Gin Tropical &amp; Magic">
+            <img src="img/gin-sabores.webp" alt="Gin Tropical &amp; Magic em quatro sabores" width="900" height="900" loading="lazy">
+          </button>
+          <h3>Gin Tropical &amp; Magic</h3>
+          <a>Perguntar no WhatsApp</a>
+        </article>
+        <article data-tipo="Outros">
+          <button aria-label="Ampliar foto de Drink de limão">
+            <img src="img/drink-limao.webp" alt="Drink de limão" width="745" height="745" loading="lazy">
+          </button>
+          <h3>Drink de limão</h3>
+          <a>Perguntar no WhatsApp</a>
+        </article>
+        <article data-tipo="Destilados">
+          <button aria-label="Ampliar foto de Licor 43 Original e Horchata">
+            <img src="img/licor-43.webp" alt="Licor 43 Original e Horchata" width="900" height="900" loading="lazy">
+          </button>
+          <h3>Licor 43 Original e Horchata</h3>
+          <a>Perguntar no WhatsApp</a>
+        </article>
+        <article hidden data-tipo="Destilados">
+          <button aria-label="Ampliar foto de Smirnoff Infusions">
+            <img src="img/smirnoff.webp" alt="Smirnoff Infusions, Red Bull e suco de maracujá" width="900" height="900" loading="lazy">
+          </button>
+          <h3>Smirnoff Infusions</h3>
+          <a>Perguntar no WhatsApp</a>
+        </article>
+        <article hidden data-tipo="Destilados">
+          <button aria-label="Ampliar foto de Johnnie Walker Double Black">
+            <img src="img/double-black.webp" alt="Johnnie Walker Double Black com Red Bull e água de coco" width="840" height="840" loading="lazy">
+          </button>
+          <h3>Johnnie Walker Double Black</h3>
+          <a>Perguntar no WhatsApp</a>
+        </article>
+        <article hidden data-tipo="Outros">
+          <button aria-label="Ampliar foto de Drinks com Draft">
+            <img src="img/drink-draft.webp" alt="Drinks em duas camadas com Draft" width="900" height="900" loading="lazy">
+          </button>
+          <h3>Drinks com Draft</h3>
+          <a>Perguntar no WhatsApp</a>
+        </article>
+        <article hidden data-tipo="Destilados">
+          <button aria-label="Ampliar foto de Buchanan's DeLuxe">
+            <img src="img/buchanans-balcao.webp" alt="Buchanan's DeLuxe com Red Bull e água de coco" width="900" height="900" loading="lazy">
+          </button>
+          <h3>Buchanan's DeLuxe</h3>
+          <a>Perguntar no WhatsApp</a>
+        </article>
+        <article hidden data-tipo="Outros">
+          <button aria-label="Ampliar foto de Drink no copo da adega">
+            <img src="img/drink-gordons.webp" alt="Drink no copo da adega com Gordon's" width="900" height="1050" loading="lazy">
+          </button>
+          <h3>Drink com Gordon's</h3>
+          <a>Perguntar no WhatsApp</a>
+        </article>
+        <article hidden data-tipo="Destilados">
+          <button aria-label="Ampliar foto de Jack Daniel's">
+            <img src="img/jack-balcao.webp" alt="Jack Daniel's com Red Bull e água de coco" width="900" height="900" loading="lazy">
+          </button>
+          <h3>Jack Daniel's</h3>
+          <a>Perguntar no WhatsApp</a>
+        </article>
+        <article hidden data-tipo="Destilados">
+          <button aria-label="Ampliar foto de White Horse">
+            <img src="img/white-horse.webp" alt="White Horse com Red Bull e água de coco" width="900" height="900" loading="lazy">
+          </button>
+          <h3>White Horse</h3>
+          <a>Perguntar no WhatsApp</a>
+        </article>
+        <article hidden data-tipo="Destilados">
+          <button aria-label="Ampliar foto de Old Parr Silver">
+            <img src="img/old-parr-silver.webp" alt="Old Parr Silver com Red Bull e água de coco" width="847" height="847" loading="lazy">
+          </button>
+          <h3>Old Parr Silver</h3>
+          <a>Perguntar no WhatsApp</a>
+        </article>
+        <article hidden data-tipo="Kits">
+          <button aria-label="Ampliar foto de Kit Gin Tônica">
+            <img src="img/kit-tanqueray.webp" alt="Kit Gin Tônica" width="900" height="900" loading="lazy">
+          </button>
           <h3>Kit Gin Tônica</h3>
-          <p>Duas garrafas Tanqueray, chocolates e Halls.</p>
+          <p>Só vitrine · Sem encomendas</p>
         </article>
-        <article class="kit">
-          <img src="img/kit-buchanans.jpg" alt="Kit Buchanan's" loading="lazy">
+        <article hidden data-tipo="Kits">
+          <button aria-label="Ampliar foto de Kit Buchanan's">
+            <img src="img/kit-buchanans.webp" alt="Kit Buchanan's" width="900" height="900" loading="lazy">
+          </button>
           <h3>Kit Buchanan's</h3>
-          <p>Whisky 12 anos, energético, petiscos e doces.</p>
+          <p>Só vitrine · Sem encomendas</p>
         </article>
-        <article class="kit">
-          <img src="img/kit-bombay.jpg" alt="Kit Bombay" loading="lazy">
+        <article hidden data-tipo="Kits">
+          <button aria-label="Ampliar foto de Kit Bombay">
+            <img src="img/kit-bombay.webp" alt="Kit Bombay" width="900" height="900" loading="lazy">
+          </button>
           <h3>Kit Bombay</h3>
-          <p>Gin Bombay Sapphire, taça, miniatura, energéticos e chocolates.</p>
+          <p>Só vitrine · Sem encomendas</p>
         </article>
-        <article class="kit">
-          <img src="img/cesta-jack.jpg" alt="Cesta Jack Daniel's" loading="lazy">
+        <article hidden data-tipo="Kits">
+          <button aria-label="Ampliar foto de Cesta Jack Daniel's">
+            <img src="img/cesta-jack.webp" alt="Cesta Jack Daniel's" width="900" height="900" loading="lazy">
+          </button>
           <h3>Cesta Jack Daniel's</h3>
-          <p>Whisky, energéticos, amendoins, chocolate e brindes.</p>
+          <p>Só vitrine · Sem encomendas</p>
         </article>
-        <article class="kit">
-          <img src="img/kit-heineken.jpg" alt="Kit Heineken" loading="lazy">
+        <article hidden data-tipo="Kits">
+          <button aria-label="Ampliar foto de Kit Heineken">
+            <img src="img/kit-heineken.webp" alt="Kit Heineken" width="900" height="769" loading="lazy">
+          </button>
           <h3>Kit Heineken</h3>
-          <p>Duas cervejas, amendoim, doces e abridor.</p>
+          <p>Só vitrine · Sem encomendas</p>
+        </article>
+        <article hidden data-tipo="Vinhos">
+          <h3>Vinhos</h3>
+          <p>Consulte os rótulos disponíveis na loja.</p>
+          <a>Perguntar no WhatsApp</a>
         </article>
       </div>
+      <button id="mais" class="botao" hidden>Mostrar mais produtos</button>
     </section>
-
-    <section class="bloco" id="local">
-      <div class="cabecalho"><span class="num">05</span><h2>Onde estamos</h2></div>
-      <dl class="info">
+    <div class="largura dupla">
+      <section id="horarios" class="bloco">
+        <h2>Horários</h2>
+        <p class="status" role="status"></p>
+        <dl></dl>
+      </section>
+      <section id="local" class="bloco">
+        <h2>Como chegar</h2>
+        <address></address>
+        <a data-link="rota">Abrir no Google Maps ↗</a>
+        <iframe title="Mapa da Adega da Madrugada" loading="lazy" width="520" height="260"></iframe>
+      </section>
+    </div>
+    <section class="largura bloco" id="contato">
+      <div class="dupla">
         <div>
-          <dt>Endereço</dt>
-          <dd>Avenida Alziro Zarur, 1239</dd>
-          <dd>Parque Savoy City, São Paulo</dd>
-          <dd><a href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Alziro+Zarur%2C+1239%2C+Parque+Savoy+City%2C+S%C3%A3o+Paulo" target="_blank" rel="noopener">Abrir no mapa</a></dd>
+          <h2>A adega</h2>
+          <p>Desde 2017, a Adega da Madrugada atende os moradores do Parque Savoy City e da região. Na nossa loja, você encontra cervejas, vinhos, destilados e drinks da casa.</p>
+          <p>Venha conhecer a loja ou fale com a gente pelo WhatsApp para consultar a disponibilidade de uma bebida.</p>
+          <p>CNPJ <strong>27.291.641/0001-07</strong></p>
         </div>
         <div>
-          <dt>Horário</dt>
-          <dd>
-            <ul class="horarios">
-              <li><span>Segunda</span><span>12h às 21h</span></li>
-              <li><span>Terça</span><span>12h às 21h</span></li>
-              <li><span>Quarta e quinta</span><span>12h às 00h</span></li>
-              <li><span>Sexta e sábado</span><span>12h às 2h</span></li>
-              <li><span>Domingo</span><span>12h às 22h</span></li>
-            </ul>
-          </dd>
+          <h3>Contato e localização</h3>
+          <ul>
+            <li><a data-link="rota"><span class="local-resumo"></span> ↗</a></li>
+            <li><a data-link="zap">WhatsApp <span class="telefone"></span></a></li>
+            <li><a data-link="instagram">Instagram </a></li>
+            <li><a data-link="avaliacoes">Buscar a loja e as avaliações no Google Maps ↗</a></li>
+          </ul>
         </div>
-        <div>
-          <dt>WhatsApp</dt>
-          <dd><a href="https://wa.me/5511958569462" target="_blank" rel="noopener">(11) 95856-9462</a></dd>
-        </div>
-        <div>
-          <dt>Instagram</dt>
-          <dd><a href="https://www.instagram.com/adegadamadrugada_/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram" aria-hidden="true"></i> @adegadamadrugada_</a></dd>
-        </div>
-      </dl>
-      <iframe class="mapa" title="Mapa da Adega da Madrugada" loading="lazy"
-        src="https://maps.google.com/maps?q=Avenida+Alziro+Zarur%2C+1239%2C+Parque+Savoy+City%2C+S%C3%A3o+Paulo&amp;z=16&amp;output=embed"></iframe>
+      </div>
     </section>
   </main>
-
-  <footer class="rodape">
-    <p class="rodape-nome" aria-hidden="true">Adega da Madrugada</p>
-    <div class="rodape-linha">
-      <nav class="rodape-links" aria-label="Contato">
-        <a href="https://wa.me/5511958569462" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> (11) 95856-9462</a>
-        <a href="https://www.instagram.com/adegadamadrugada_/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram" aria-hidden="true"></i> @adegadamadrugada_</a>
-        <a href="#local"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Avenida Alziro Zarur, 1239</a>
-      </nav>
-      <div class="legal">
-        <p>Venda de bebidas alcoólicas proibida para menores de 18 anos. Beba com moderação.</p>
-        <p>Adega da Madrugada · Desde 2017 · CNPJ 27.291.641/0001-07</p>
-      </div>
+  <footer>
+    <div class="largura">
+      <a class="telefone" data-link="zap"></a>
+      <a data-link="instagram"></a>
+      <p>Venda proibida para menores de 18 anos. Beba com moderação.</p>
+      <p>Adega da Madrugada · Desde 2017 · <a href="#contato">Dados da loja</a></p>
     </div>
   </footer>
-
-  <a class="zap" href="https://wa.me/5511958569462" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">
-    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
-  </a>
-
-  <dialog class="ampliada" id="ampliada" aria-label="Foto ampliada">
-    <button type="button" aria-label="Fechar">&times;</button>
-    <img id="ampliada-foto" src="" alt="">
-    <p id="ampliada-legenda"></p>
+  <a class="zap" data-link="zap" aria-label="Chamar no WhatsApp"><svg aria-hidden="true"><use href="#whatsapp"/></svg></a>
+  <dialog aria-label="Foto ampliada">
+    <button aria-label="Fechar">×</button>
+    <figure></figure>
+    <p></p>
   </dialog>
-
-  <script src="js/index.js"></script>
 </body>
 </html>
